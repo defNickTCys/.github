@@ -1,0 +1,25 @@
+name: Proposta / Melhoria
+description: Propor nova funcionalidade, ajuste de escopo ou melhoria técnica.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou objetivo
+      description: Qual dor ou necessidade esta mudança resolve?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Escopo proposto
+      description: Limites claros do que entra e do que fica fora.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critérios de aceite
+      description: Como validar objetivamente que a entrega está concluída?
+    validations:
+      required: true

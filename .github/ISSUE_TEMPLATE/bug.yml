@@ -1,0 +1,29 @@
+name: Relato de Bug
+description: Reportar comportamento inesperado, regressão ou falha reproduzível.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: symptom
+    attributes:
+      label: Sintoma
+      description: O que falhou ou se comportou de forma inesperada?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Passos para reproduzir
+      description: Comandos ou sequência mínima para reproduzir o erro.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Ambiente
+      placeholder: Ex.: Windows 11, PowerShell 7.6, Python 3.13
